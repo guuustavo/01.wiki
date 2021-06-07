@@ -90,3 +90,4 @@ O objetivo desta funcionalidade é conectar os usuários. Será apresentado foto
 
 
 
+Dúvidas, críticas sugestões são bem vindas. Fiquem à vontade em me procurar! 
