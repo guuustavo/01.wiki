@@ -89,5 +89,8 @@ O objetivo desta funcionalidade é conectar os usuários. Será apresentado foto
 * Há planos pagos, Tinder Plus e Gold com configurações diferentes que não serão abordados nesta documentação.
 
 
+***
+
+
 
 Dúvidas, críticas sugestões são bem vindas. Fiquem à vontade em me procurar! 
