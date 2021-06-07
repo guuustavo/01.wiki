@@ -44,6 +44,7 @@ há versão paga, com configurações diferentes que não serão abordados neste
 ## 3. Requisitos de interface
 **3.1 Interface do usuário (UI):**
 a interface deve ser intuitiva, assegurar a motivação e o engajamento do usuário (aspecto de gamificação é desejável). Além disso, deve garantir a fidelidade de navegação, e prevenção de erros. 
+
 **3.2 Interfaces de comunicação:** 
 deve haver feedback das ações feitas pelo usuário, como negativo para não desejo de conexão, positivo para desejo de conexão, momento wow para alerta de conexão feita.
  
