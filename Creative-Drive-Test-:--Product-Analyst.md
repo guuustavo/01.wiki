@@ -24,7 +24,7 @@ cada usuário terá um perfil pessoal, com informações pessoais, interesses, f
 * notificações de conexão, mensagem ao usar em segundo plano.
 
 **2.3 Características do usuário:** 
-usuários dispostos a fazer conexões pessoais. É esperada um maior engajamento maior do público solteiro, de faixa etária adulta e disposto a fazer novas conexões 
+usuários, maiores de 18 anos dispostos a fazer conexões pessoais. É esperada um maior engajamento maior do público solteiro, de faixa etária adulta e disposto a fazer novas conexões. 
 
 **2.4 Ambiente operacional:**
 mobile compatível com Android e iOS 
@@ -39,7 +39,7 @@ mobile compatível com Android e iOS
 serviço de geolocalização, acesso à redes sociais, falta de internet em regiões de interior
 
 **2.7 Pendência:** 
-há versão paga, com configurações diferentes que não serão abordados neste docuemnto.
+há versão paga, com configurações diferentes da versão gratuita que não serão abordados neste docuemnto.
  
 ## 3. Requisitos de interface
 **3.1 Interface do usuário (UI):**
